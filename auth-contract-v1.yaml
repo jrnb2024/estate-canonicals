@@ -1,5 +1,5 @@
 schema_version: 1
-as_of: '2027-01-01T06:01:03Z'
+as_of: '2027-01-02T06:00:49Z'
 claim_shape_version: 2.1.0
 issuers:
 - iss: https://ct.brokapps.ai
